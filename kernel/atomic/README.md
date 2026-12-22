@@ -1,0 +1,2 @@
+# Atomic relations
+Optional, domain-independent counterexamples. Read relations.json first when a task appears to drift. These are typed examples and executable propositions, not a new task language, learned weights, or a requirement to emit intermediate reasoning. A counterexample disproves a universal implication, not every instance of it. Equality is typed structural equality unless otherwise specified; null means unknown in these records. Use the relevant SOP to act.

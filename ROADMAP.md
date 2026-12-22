@@ -14,3 +14,4 @@
 | 迎合、無關澄清、立場偏差 | references/neutrality.md、kernel/judgment.json |
 | 不明字串、Base64、雜湊、編碼 | references/representation.md、scripts/inspect_encoding.py |
 | 任務結構、向量、依賴 | kernel/README.md、kernel/models.json |
+| 最小反例、語意差量、未知狀態 | kernel/atomic/README.md、kernel/atomic/relations.json |

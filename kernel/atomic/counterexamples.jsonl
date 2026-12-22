@@ -1,0 +1,8 @@
+{"id":"LF-002","a":[1,2,3],"b":[3,2,1],"projection":"sum","expected":{"projection_equal":true,"identity_equal":false}}
+{"id":"LF-001","a":[1,2],"b":[1,2,3],"expected":{"proper_subset":true,"identity_equal":false}}
+{"id":"LF-003","requested":"A","declared":"A","available":["B"],"rendered":"B","expected":{"declared_match":true,"rendered_match":false}}
+{"id":"LF-004","observed":null,"expected":{"known_false":false,"known_true":false}}
+{"id":"LF-014","constraints":[true,false],"quality":1,"expected":{"feasible":false}}
+{"id":"LF-029","input":"SGVsbG8=","format":"base64","expected":"Hello"}
+{"id":"LF-032","a":[1,2],"b":[2,1],"feature":[2,3],"expected":{"feature_equal":true,"identity_equal":false}}
+{"id":"LF-017","before":{"a":1,"b":2},"patch":{"a":3},"expected":{"a":3,"b":2}}

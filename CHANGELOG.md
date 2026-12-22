@@ -1,4 +1,7 @@
 # Changelog
+## 1.2.0 — 2026-12-22
+Atomic non-entailment relations, concrete counterexamples, semantic delta, three-valued logic and recovery transitions. Optional executable examples; no claim of model improvement. Consolidation release.
+
 ## 1.1.0 — 2026-12-22
 Domain-independent JSON models, explicit feature vectors, result-first learning, judgment/relevance, encoding and integrity SOP, local encoding probe, LF-019–033. No model-effectiveness claim.
 

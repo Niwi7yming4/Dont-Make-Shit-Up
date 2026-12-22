@@ -15,3 +15,6 @@ A lightweight agent skill for correcting semantic drift, logical mistakes, sourc
 
 ## v1.1
 Optional domain-independent JSON models, explicit feature vectors, result-first learning, evidence-based judgment, and local encoding recognition. See [kernel](kernel/README.md) and [representation SOP](references/representation.md). These are reasoning aids, not neural weights or a modeling workflow.
+
+## v1.2
+[Atomic kernel](kernel/atomic/README.md): minimal counterexamples and typed relations. Optional, domain-independent, no additional reporting requirement. `f(a)=f(b)` does not entail `a=b`.

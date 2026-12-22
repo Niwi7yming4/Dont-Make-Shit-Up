@@ -1,0 +1,35 @@
+{
+  "values": [
+    true,
+    false,
+    null
+  ],
+  "and": [
+    [
+      true,
+      false,
+      null
+    ],
+    [
+      false,
+      false,
+      false
+    ],
+    [
+      null,
+      false,
+      null
+    ]
+  ],
+  "not": [
+    false,
+    true,
+    null
+  ],
+  "order": [
+    true,
+    false,
+    null
+  ],
+  "note": "Strong Kleene three-valued logic; null is unknown, not false."
+}
