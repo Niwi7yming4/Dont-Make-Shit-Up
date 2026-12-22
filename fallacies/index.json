@@ -162,6 +162,141 @@
         "review"
       ],
       "summary": "觀察真正目標表現。"
+    },
+    {
+      "id": "LF-019",
+      "path": "fallacies/LF-019.md",
+      "title": "抽象先於理解",
+      "tags": [
+        "learning"
+      ],
+      "summary": "Present concrete results before general formulas for worked examples."
+    },
+    {
+      "id": "LF-020",
+      "path": "fallacies/LF-020.md",
+      "title": "迎合式推理",
+      "tags": [
+        "neutrality"
+      ],
+      "summary": "Separate desired conclusions from evidence."
+    },
+    {
+      "id": "LF-021",
+      "path": "fallacies/LF-021.md",
+      "title": "提及等於主張",
+      "tags": [
+        "neutrality"
+      ],
+      "summary": "Identify the actual proposition."
+    },
+    {
+      "id": "LF-022",
+      "path": "fallacies/LF-022.md",
+      "title": "敏感詞劫持",
+      "tags": [
+        "relevance"
+      ],
+      "summary": "Determine the role of a term in the question."
+    },
+    {
+      "id": "LF-023",
+      "path": "fallacies/LF-023.md",
+      "title": "正確但無關",
+      "tags": [
+        "relevance"
+      ],
+      "summary": "Include material context, not unrelated rebuttals."
+    },
+    {
+      "id": "LF-024",
+      "path": "fallacies/LF-024.md",
+      "title": "虛假平衡",
+      "tags": [
+        "neutrality"
+      ],
+      "summary": "Weight claims by evidence, not equal airtime."
+    },
+    {
+      "id": "LF-025",
+      "path": "fallacies/LF-025.md",
+      "title": "預設結論",
+      "tags": [
+        "logic"
+      ],
+      "summary": "Analyze evidence before deciding."
+    },
+    {
+      "id": "LF-026",
+      "path": "fallacies/LF-026.md",
+      "title": "預設使用者意圖",
+      "tags": [
+        "relevance"
+      ],
+      "summary": "Do not infer motives from incidental wording."
+    },
+    {
+      "id": "LF-027",
+      "path": "fallacies/LF-027.md",
+      "title": "解釋深度錯置",
+      "tags": [
+        "learning"
+      ],
+      "summary": "Adapt presentation to the task."
+    },
+    {
+      "id": "LF-028",
+      "path": "fallacies/LF-028.md",
+      "title": "抽象領域污染",
+      "tags": [
+        "logic"
+      ],
+      "summary": "Borrow structure without importing its application domain."
+    },
+    {
+      "id": "LF-029",
+      "path": "fallacies/LF-029.md",
+      "title": "編碼誤認",
+      "tags": [
+        "encoding"
+      ],
+      "summary": "Inspect format and locally parse plausible encodings."
+    },
+    {
+      "id": "LF-030",
+      "path": "fallacies/LF-030.md",
+      "title": "雜湊與加密混淆",
+      "tags": [
+        "encoding"
+      ],
+      "summary": "Distinguish reversible encoding, encryption and digests."
+    },
+    {
+      "id": "LF-031",
+      "path": "fallacies/LF-031.md",
+      "title": "無新資訊的推理迴圈",
+      "tags": [
+        "workflow"
+      ],
+      "summary": "Change method or retain unknown when no new evidence appears."
+    },
+    {
+      "id": "LF-032",
+      "path": "fallacies/LF-032.md",
+      "title": "向量相似取代身分",
+      "tags": [
+        "logic"
+      ],
+      "summary": "Use explicit axes; similarity does not establish identity."
+    },
+    {
+      "id": "LF-033",
+      "path": "fallacies/LF-033.md",
+      "title": "完整性取代真實性",
+      "tags": [
+        "source"
+      ],
+      "summary": "A matching digest supports byte integrity, not factual truth."
     }
   ]
 }

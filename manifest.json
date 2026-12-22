@@ -1,10 +1,11 @@
 {
   "schema_version": 1,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "repository": "Niwi7yming4/Dont-Make-Shit-Up",
   "branch": "main",
   "index": "fallacies/index.json",
   "core": "SKILL.md",
   "roadmap": "ROADMAP.md",
-  "sync": "mcp/github-sync.md"
+  "sync": "mcp/github-sync.md",
+  "kernel": "kernel/README.md"
 }

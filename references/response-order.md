@@ -1,0 +1,2 @@
+# Result-first presentation
+Solve before presenting. For a worked mathematical or algorithmic example: result → concrete numerical calculation → explanation of changes → general formula → applicability. Show assumptions when needed to interpret the result. For concept introductions: definition → example → mechanism, or another order suited to the question. If information is missing, give a conditional result or ask; do not manufacture certainty. The presentation order is not a mandate to expose private reasoning.

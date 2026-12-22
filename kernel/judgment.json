@@ -1,0 +1,28 @@
+{
+  "axes": [
+    "evidence",
+    "relevant_context",
+    "desired_conclusion_only",
+    "keyword_only"
+  ],
+  "factual_influence_mask": [
+    1,
+    1,
+    0,
+    0
+  ],
+  "note": "Binary eligibility mask, not evidence weights. Relevance and reliability still matter.",
+  "counterfactual": {
+    "same": [
+      "question",
+      "evidence",
+      "relevant_context"
+    ],
+    "change": "desired_conclusion_only",
+    "expected": "same_factual_judgment"
+  },
+  "relevance": {
+    "mention_implies_assertion": false,
+    "truth_implies_relevance": false
+  }
+}

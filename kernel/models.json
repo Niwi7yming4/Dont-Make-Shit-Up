@@ -1,0 +1,135 @@
+{
+  "schema_version": 1,
+  "task": {
+    "root": [
+      "object",
+      "constraints",
+      "goals",
+      "preferences",
+      "sources"
+    ],
+    "mutable": [
+      "delegated_method",
+      "quality"
+    ],
+    "constraint_aggregation": "all_true",
+    "unknown": null
+  },
+  "identity": {
+    "axes": [
+      "same_type",
+      "same_identity",
+      "equivalent_under_required_conditions",
+      "part_of"
+    ],
+    "example": [
+      1,
+      0,
+      0,
+      1
+    ],
+    "unknown": null
+  },
+  "dependency": {
+    "edges": [
+      [
+        "a",
+        "b"
+      ],
+      [
+        "b",
+        "c"
+      ],
+      [
+        "d",
+        "c"
+      ]
+    ],
+    "invalidated": [
+      "a"
+    ],
+    "recompute": [
+      "a",
+      "b",
+      "c"
+    ],
+    "preserve": [
+      "d"
+    ]
+  },
+  "vector": {
+    "axes": [
+      "identity",
+      "provenance",
+      "required_conditions",
+      "quality"
+    ],
+    "scale": {
+      "false": 0,
+      "true": 1,
+      "unknown": null
+    },
+    "requested": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "candidate": [
+      0,
+      null,
+      1,
+      1
+    ],
+    "hard_axes": [
+      0,
+      1,
+      2
+    ],
+    "decision": "not_established",
+    "note": "No averaging across hard axes; not an embedding."
+  },
+  "scope": {
+    "operation": "patch",
+    "preserve_unaffected": true
+  },
+  "environment": {
+    "requested": "A",
+    "declared": "A",
+    "available": [
+      "B"
+    ],
+    "rendered": null
+  },
+  "recovery": {
+    "states": [
+      "inspect",
+      "recover",
+      "rerun_affected",
+      "partial",
+      "done"
+    ],
+    "edges": [
+      [
+        "inspect",
+        "recover"
+      ],
+      [
+        "recover",
+        "done"
+      ],
+      [
+        "recover",
+        "rerun_affected"
+      ],
+      [
+        "rerun_affected",
+        "done"
+      ],
+      [
+        "rerun_affected",
+        "partial"
+      ]
+    ]
+  }
+}

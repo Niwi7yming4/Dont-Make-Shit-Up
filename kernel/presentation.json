@@ -1,0 +1,23 @@
+{
+  "worked_example": {
+    "solve_before_present": true,
+    "order": [
+      "result",
+      "numerical_calculation",
+      "explanation",
+      "general_formula",
+      "conditions"
+    ]
+  },
+  "concept_introduction": {
+    "order": [
+      "concept",
+      "example",
+      "mechanism"
+    ],
+    "flexible": true
+  },
+  "missing_information": {
+    "result": "conditional_or_unknown"
+  }
+}

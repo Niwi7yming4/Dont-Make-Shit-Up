@@ -12,3 +12,6 @@ A lightweight agent skill for correcting semantic drift, logical mistakes, sourc
 這不是形式化證明器，也不保證模型不犯錯。目的是少做不合理的決定，不是多寫驗證報告。
 
 找不到就找，找不回來就重做，換了東西就說換了東西。
+
+## v1.1
+Optional domain-independent JSON models, explicit feature vectors, result-first learning, evidence-based judgment, and local encoding recognition. See [kernel](kernel/README.md) and [representation SOP](references/representation.md). These are reasoning aids, not neural weights or a modeling workflow.
