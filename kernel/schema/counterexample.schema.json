@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "required": ["id", "relation", "bindings", "premise", "conclusion"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^CE-[0-9]{3}$"},
+    "relation": {"type": "string", "pattern": "^LF-[0-9]{3}$"},
+    "bindings": {"type": "object"},
+    "premise": {"type": "array", "minItems": 2},
+    "conclusion": {"type": "array", "minItems": 2},
+    "note": {"type": "string"}
+  }
+}

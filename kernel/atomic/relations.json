@@ -1,142 +1,34 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "operator": "does_not_entail",
   "relations": [
-    {
-      "id": "LF-001",
-      "premise": "proper_subset",
-      "conclusion": "identity"
-    },
-    {
-      "id": "LF-002",
-      "premise": "equal_projection",
-      "conclusion": "identity"
-    },
-    {
-      "id": "LF-003",
-      "premise": "declared",
-      "conclusion": "rendered"
-    },
-    {
-      "id": "LF-004",
-      "premise": "not_found",
-      "conclusion": "not_exists"
-    },
-    {
-      "id": "LF-005",
-      "premise": "inferred",
-      "conclusion": "observed"
-    },
-    {
-      "id": "LF-006",
-      "premise": "cooccurrence",
-      "conclusion": "causation"
-    },
-    {
-      "id": "LF-007",
-      "premise": "agreement",
-      "conclusion": "truth"
-    },
-    {
-      "id": "LF-008",
-      "premise": "possible",
-      "conclusion": "necessary"
-    },
-    {
-      "id": "LF-009",
-      "premise": "means_satisfied",
-      "conclusion": "goal_satisfied"
-    },
-    {
-      "id": "LF-010",
-      "premise": "local_gain",
-      "conclusion": "global_gain"
-    },
-    {
-      "id": "LF-011",
-      "premise": "effort_increase",
-      "conclusion": "progress_increase"
-    },
-    {
-      "id": "LF-012",
-      "premise": "execution_success",
-      "conclusion": "correctness"
-    },
-    {
-      "id": "LF-013",
-      "premise": "similarity",
-      "conclusion": "identity"
-    },
-    {
-      "id": "LF-014",
-      "premise": "quality_high",
-      "conclusion": "feasibility"
-    },
-    {
-      "id": "LF-015",
-      "premise": "same_name",
-      "conclusion": "same_version"
-    },
-    {
-      "id": "LF-016",
-      "premise": "explanation",
-      "conclusion": "repair"
-    },
-    {
-      "id": "LF-017",
-      "premise": "local_edit",
-      "conclusion": "global_replacement"
-    },
-    {
-      "id": "LF-018",
-      "premise": "metric_gain",
-      "conclusion": "goal_gain"
-    },
-    {
-      "id": "LF-020",
-      "premise": "desired_conclusion",
-      "conclusion": "evidence"
-    },
-    {
-      "id": "LF-021",
-      "premise": "mention",
-      "conclusion": "assertion"
-    },
-    {
-      "id": "LF-023",
-      "premise": "truth",
-      "conclusion": "relevance"
-    },
-    {
-      "id": "LF-028",
-      "premise": "shared_structure",
-      "conclusion": "shared_domain"
-    },
-    {
-      "id": "LF-029",
-      "premise": "unrecognized",
-      "conclusion": "invalid_encoding"
-    },
-    {
-      "id": "LF-030",
-      "premise": "encoded",
-      "conclusion": "encrypted"
-    },
-    {
-      "id": "LF-031",
-      "premise": "repeat_method",
-      "conclusion": "new_information"
-    },
-    {
-      "id": "LF-032",
-      "premise": "equal_feature_vector",
-      "conclusion": "identity"
-    },
-    {
-      "id": "LF-033",
-      "premise": "integrity",
-      "conclusion": "truth"
-    }
+    {"id": "LF-001", "premise": "proper_subset", "conclusion": "identity"},
+    {"id": "LF-002", "premise": "equal_projection", "conclusion": "identity"},
+    {"id": "LF-003", "premise": "declared", "conclusion": "rendered"},
+    {"id": "LF-004", "premise": "not_found", "conclusion": "not_exists"},
+    {"id": "LF-005", "premise": "inferred", "conclusion": "observed"},
+    {"id": "LF-006", "premise": "cooccurrence", "conclusion": "causation"},
+    {"id": "LF-007", "premise": "agreement", "conclusion": "truth"},
+    {"id": "LF-008", "premise": "possible", "conclusion": "necessary"},
+    {"id": "LF-009", "premise": "means_satisfied", "conclusion": "goal_satisfied"},
+    {"id": "LF-010", "premise": "local_gain", "conclusion": "global_gain"},
+    {"id": "LF-011", "premise": "effort_increase", "conclusion": "progress_increase"},
+    {"id": "LF-012", "premise": "execution_success", "conclusion": "correctness"},
+    {"id": "LF-013", "premise": "similarity", "conclusion": "identity"},
+    {"id": "LF-014", "premise": "quality_high", "conclusion": "feasibility"},
+    {"id": "LF-015", "premise": "same_name", "conclusion": "same_version"},
+    {"id": "LF-016", "premise": "explanation", "conclusion": "repair"},
+    {"id": "LF-017", "premise": "local_edit", "conclusion": "global_replacement"},
+    {"id": "LF-018", "premise": "metric_gain", "conclusion": "goal_gain"},
+    {"id": "LF-020", "premise": "desired_conclusion", "conclusion": "evidence"},
+    {"id": "LF-021", "premise": "mention", "conclusion": "assertion"},
+    {"id": "LF-023", "premise": "truth", "conclusion": "relevance"},
+    {"id": "LF-028", "premise": "shared_structure", "conclusion": "shared_domain"},
+    {"id": "LF-029", "premise": "unrecognized", "conclusion": "invalid_encoding"},
+    {"id": "LF-030", "premise": "encoded", "conclusion": "encrypted"},
+    {"id": "LF-031", "premise": "repeat_method", "conclusion": "new_information"},
+    {"id": "LF-032", "premise": "equal_feature_vector", "conclusion": "identity"},
+    {"id": "LF-033", "premise": "integrity", "conclusion": "truth"}
   ],
   "note": "Non-entailment is not negation; context may establish the conclusion independently."
 }

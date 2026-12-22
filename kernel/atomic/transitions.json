@@ -1,42 +1,17 @@
 {
   "initial": "understand",
+  "terminal": ["deliver", "partial"],
   "edges": [
-    [
-      "understand",
-      "execute"
-    ],
-    [
-      "execute",
-      "deliver"
-    ],
-    [
-      "execute",
-      "diagnose"
-    ],
-    [
-      "diagnose",
-      "recover"
-    ],
-    [
-      "recover",
-      "execute"
-    ],
-    [
-      "diagnose",
-      "rerun_affected"
-    ],
-    [
-      "rerun_affected",
-      "execute"
-    ],
-    [
-      "diagnose",
-      "partial"
-    ]
+    {"from": "understand", "on": "conditions_defined", "to": "execute"},
+    {"from": "execute", "on": "work_done", "to": "check"},
+    {"from": "check", "on": "pass", "to": "deliver"},
+    {"from": "check", "on": "fail", "to": "diagnose"},
+    {"from": "check", "on": "unknown", "to": "diagnose"},
+    {"from": "diagnose", "on": "original_recoverable", "to": "recover"},
+    {"from": "diagnose", "on": "original_lost", "to": "rerun_affected"},
+    {"from": "diagnose", "on": "limit_cannot_be_resolved", "to": "partial"},
+    {"from": "recover", "on": "restored", "to": "execute"},
+    {"from": "rerun_affected", "on": "rerun_done", "to": "execute"}
   ],
-  "guard": {
-    "deliver": "required_conditions_established",
-    "partial": "unresolved_material_limit",
-    "retry": "new_information_or_method"
-  }
+  "note": "The only recovery flow. deliver is reachable only from check on pass, so recovered or rerun work is always checked again."
 }

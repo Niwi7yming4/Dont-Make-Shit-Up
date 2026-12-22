@@ -1,0 +1,15 @@
+# Copy to .github/workflows/ and adjust the skill path. Commit dmsu.json and .dmsu/.
+# Set the repository variable DMSU_LOCK to the lock_sha256 printed by "gate.py lock".
+name: delivery-gate
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y poppler-utils
+      - run: python3 path/to/dont-make-shit-up/scripts/gate.py check --expect-lock "$DMSU_LOCK"
+        env:
+          DMSU_LOCK: ${{ vars.DMSU_LOCK }}

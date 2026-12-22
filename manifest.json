@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "1.2.0",
+  "version": "2.0.1",
   "repository": "Niwi7yming4/Dont-Make-Shit-Up",
   "branch": "main",
   "index": "fallacies/index.json",
@@ -8,5 +8,6 @@
   "roadmap": "ROADMAP.md",
   "sync": "mcp/github-sync.md",
   "kernel": "kernel/README.md",
-  "atomic": "kernel/atomic/README.md"
+  "atomic": "kernel/atomic/README.md",
+  "gate": "references/gate.md"
 }

@@ -1,0 +1,7 @@
+{
+  "hooks": {
+    "Stop": [
+      {"hooks": [{"type": "command", "command": "python3 \"/path/to/dont-make-shit-up/hooks/stop_gate.py\"", "timeout": 600}]}
+    ]
+  }
+}

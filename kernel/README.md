@@ -1,2 +1,12 @@
-# Domain-independent structural hints
-These JSON files are optional reasoning aids, not a modeling task, executable policy engine, learned embedding or neural weights. Borrow hierarchy, typed identity, dependency, vector and state semantics without importing the source application's domain. Do not require users or agents to fill these objects for routine work. Read only the relevant model. English keys are identifiers; numeric vectors have explicit axes and null means unknown. Do not treat illustrative weights as calibrated probabilities.
+# Kernel
+Rules that programs read. If no program reads a file, it does not belong here; `scripts/check_kernel.py` rejects it.
+
+| File | Used for |
+|---|---|
+| atomic/truth-tables.json | gate.py combines requirement results with it |
+| atomic/transitions.json | gate.py reads the next step from it |
+| schema/contract.schema.json | gate.py rejects contracts that contain anything but conditions |
+| models.json | worked examples; check_kernel.py recomputes each answer |
+| atomic/relations.json, counterexamples.jsonl | check_kernel.py evaluates each counterexample |
+
+null means unknown, not false. Hard axes are never averaged with quality.

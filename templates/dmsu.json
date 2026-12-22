@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "requirements": [
+    {"id": "fonts", "check": "pdf_font", "file": "report.pdf", "text": [
+      {"script": "cjk", "fonts": ["DFKai*"]},
+      {"script": "latin", "fonts": ["TimesNewRoman*"]}
+    ]},
+    {"id": "original", "check": "source_intact", "file": "source/data.csv"},
+    {"id": "one-run", "check": "same_run", "inputs": ["source/data.csv"], "outputs": ["out/graph.png", "out/layout.json"]},
+    {"id": "only-hair", "check": "json_scope", "file": "model.bbmodel", "allowed": ["/elements/HAIR-CUBE-UUID/*"]}
+  ]
+}

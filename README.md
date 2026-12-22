@@ -13,8 +13,25 @@ A lightweight agent skill for correcting semantic drift, logical mistakes, sourc
 
 找不到就找，找不回來就重做，換了東西就說換了東西。
 
-## v1.1
-Optional domain-independent JSON models, explicit feature vectors, result-first learning, evidence-based judgment, and local encoding recognition. See [kernel](kernel/README.md) and [representation SOP](references/representation.md). These are reasoning aids, not neural weights or a modeling workflow.
+## v2.0：從提醒變成關卡
+| 內容 | 形式 |
+|---|---|
+| 目的、判斷、取捨 | 自然語言（SKILL.md、references/） |
+| 狀態、必要條件、依賴 | JSON 加 schema（kernel/） |
+| 字體、雜湊、來源、修改範圍 | 腳本實測（scripts/gate.py） |
+| 能否交付 | 腳本回傳 pass、fail 或 unknown |
 
-## v1.2
-[Atomic kernel](kernel/atomic/README.md): minimal counterexamples and typed relations. Optional, domain-independent, no additional reporting requirement. `f(a)=f(b)` does not entail `a=b`.
+```
+python3 scripts/gate.py lock     # 動工前
+python3 scripts/gate.py check    # 交付前
+```
+合約只寫條件，沒有欄位可以自填「已通過」。用法與限制見 [gate](references/gate.md)。
+
+需要 Python 3.9 以上；字體檢查另需 poppler（pdftohtml、pdffonts），缺少時回傳 unknown。
+
+修改 kernel 或腳本後執行：
+```
+python3 scripts/check_kernel.py
+python3 -m unittest discover -s tests
+```
+測試證明關卡會擋下列出的錯誤，不證明模型因此少犯錯；後者仍需對照測試。
