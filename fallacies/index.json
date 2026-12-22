@@ -1,0 +1,167 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "id": "LF-001",
+      "path": "fallacies/LF-001.md",
+      "title": "部分取代整體",
+      "tags": [
+        "modeling"
+      ],
+      "summary": "先辨認完整物件及組成。"
+    },
+    {
+      "id": "LF-002",
+      "path": "fallacies/LF-002.md",
+      "title": "同分取代同解",
+      "tags": [
+        "algorithm"
+      ],
+      "summary": "保存原始解與生成鏈。"
+    },
+    {
+      "id": "LF-003",
+      "path": "fallacies/LF-003.md",
+      "title": "宣告取代實際",
+      "tags": [
+        "environment"
+      ],
+      "summary": "查實際環境並修復或揭露。"
+    },
+    {
+      "id": "LF-004",
+      "path": "fallacies/LF-004.md",
+      "title": "未知當不存在",
+      "tags": [
+        "source"
+      ],
+      "summary": "查路徑、權限與版本。"
+    },
+    {
+      "id": "LF-005",
+      "path": "fallacies/LF-005.md",
+      "title": "推論當原始資料",
+      "tags": [
+        "research"
+      ],
+      "summary": "標明來源與衍生關係。"
+    },
+    {
+      "id": "LF-006",
+      "path": "fallacies/LF-006.md",
+      "title": "相關當因果",
+      "tags": [
+        "research"
+      ],
+      "summary": "考慮替代解釋與研究設計。"
+    },
+    {
+      "id": "LF-007",
+      "path": "fallacies/LF-007.md",
+      "title": "共識當真相",
+      "tags": [
+        "review"
+      ],
+      "summary": "回到原始命題與獨立證據。"
+    },
+    {
+      "id": "LF-008",
+      "path": "fallacies/LF-008.md",
+      "title": "可能當必然",
+      "tags": [
+        "logic"
+      ],
+      "summary": "保留不確定性。"
+    },
+    {
+      "id": "LF-009",
+      "path": "fallacies/LF-009.md",
+      "title": "規則取代目的",
+      "tags": [
+        "modeling"
+      ],
+      "summary": "理解規則目的與實際成果。"
+    },
+    {
+      "id": "LF-010",
+      "path": "fallacies/LF-010.md",
+      "title": "局部改善當整體改善",
+      "tags": [
+        "editing"
+      ],
+      "summary": "保留基準並修復依賴。"
+    },
+    {
+      "id": "LF-011",
+      "path": "fallacies/LF-011.md",
+      "title": "投入當進度",
+      "tags": [
+        "workflow"
+      ],
+      "summary": "依實際交付調整工作。"
+    },
+    {
+      "id": "LF-012",
+      "path": "fallacies/LF-012.md",
+      "title": "無報錯當正確",
+      "tags": [
+        "coding"
+      ],
+      "summary": "操作真正功能。"
+    },
+    {
+      "id": "LF-013",
+      "path": "fallacies/LF-013.md",
+      "title": "相似當等價",
+      "tags": [
+        "logic"
+      ],
+      "summary": "明確等價條件與差異。"
+    },
+    {
+      "id": "LF-014",
+      "path": "fallacies/LF-014.md",
+      "title": "偏好取代限制",
+      "tags": [
+        "workflow"
+      ],
+      "summary": "先滿足必要條件。"
+    },
+    {
+      "id": "LF-015",
+      "path": "fallacies/LF-015.md",
+      "title": "版本錯置",
+      "tags": [
+        "source"
+      ],
+      "summary": "讀取指定版本。"
+    },
+    {
+      "id": "LF-016",
+      "path": "fallacies/LF-016.md",
+      "title": "解釋取代修復",
+      "tags": [
+        "workflow"
+      ],
+      "summary": "定位原因並實際修改。"
+    },
+    {
+      "id": "LF-017",
+      "path": "fallacies/LF-017.md",
+      "title": "範圍漂移",
+      "tags": [
+        "editing"
+      ],
+      "summary": "保留未指定部分。"
+    },
+    {
+      "id": "LF-018",
+      "path": "fallacies/LF-018.md",
+      "title": "代理指標取代目標",
+      "tags": [
+        "review"
+      ],
+      "summary": "觀察真正目標表現。"
+    }
+  ]
+}
