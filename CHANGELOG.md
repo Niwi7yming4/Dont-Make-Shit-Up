@@ -1,7 +1,13 @@
-# 2.0.1
-按需 MCP 同步、補齊原子關係反例、補充 same_run 因果限制及簡易算法例證。
-
 # Changelog
+## 2.1.0 — 2026-12-23
+- 新增 scripts/doc_pages.py：實際排版後回報頁數、每頁印出的號碼、文字所在頁、過期的目錄頁碼。
+- 新增 scripts/text_count.py、scripts/docx_leftovers.py，共用 scripts/doc_lib.py。
+- gate.py 新增 page_count 檢查；LibreOffice 估計的頁數一律為 unknown。
+- Windows 上的 Word 排版路徑尚未實測。
+
+## 2.0.1
+- 按需 MCP 同步、補齊原子關係反例、補充 same_run 因果限制及簡易算法例證。
+
 ## 2.0.0 — 2026-12-22
 - 新增 scripts/gate.py：lock、run、check，實測字體、原始檔、同次運算、檔案範圍、JSON 內部範圍。
 - 新增 scripts/check_kernel.py：kernel 的答案全部重新計算；取代把資料寫死的 test_relations.py。

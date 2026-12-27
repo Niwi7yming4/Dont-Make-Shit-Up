@@ -4,6 +4,7 @@
 |---|---|
 | 同分、相似、局部正確、邏輯推論 | references/logic.md |
 | 指定字體、原始檔、同次運算、修改範圍的實測 | references/gate.md、scripts/gate.py |
+| DOCX／PDF 的真實頁碼、字數、殘留內容 | references/doc-tools.md |
 | 任務被換成容易做的版本 | references/semantic-drift.md |
 | 引用、附件、資料缺失、版本 | references/source-provenance.md |
 | 工具失敗、重跑、狀態遺失 | references/problem-solving.md |

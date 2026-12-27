@@ -4,6 +4,7 @@
 | check | 實測內容 | 欄位 |
 |---|---|---|
 | pdf_font | PDF 每段文字實際使用的字體，以及是否嵌入 | file、text: [{script, fonts}] |
+| page_count | PDF 實際頁數；DOCX 只有用 Word 排版才算實測，否則為 unknown | file、min 或 max |
 | source_intact | 原始檔自 lock 後是否不變 | file、sha256（選填） |
 | same_run | 所有成果是否出自同一次成功運算，且輸入未變 | inputs、outputs |
 | file_scope | 資料夾內的改動是否都在允許範圍 | root、allowed、ignore（選填） |

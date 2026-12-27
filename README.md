@@ -29,6 +29,15 @@ python3 scripts/gate.py check    # 交付前
 
 需要 Python 3.9 以上；字體檢查另需 poppler（pdftohtml、pdffonts），缺少時回傳 unknown。
 
+## v2.1：文件實測
+DOCX 屬性寫的頁數，不是真的頁數。
+```
+python3 scripts/doc_pages.py report.docx --find "第三章"
+python3 scripts/text_count.py report.docx
+python3 scripts/docx_leftovers.py report.docx
+```
+見 [doc-tools](references/doc-tools.md)。
+
 修改 kernel 或腳本後執行：
 ```
 python3 scripts/check_kernel.py

@@ -249,6 +249,30 @@ class Gate(unittest.TestCase):
         self.gate("lock")
         self.expect(1, "does not exist")
 
+    # page count
+    @poppler
+    def test_page_count(self):
+        self.put("o.pdf", pdf([("Courier", "abc")]))
+        self.contract({"check": "page_count", "file": "o.pdf", "max": 1})
+        self.gate("lock")
+        self.expect(0, "1 physical page")
+        self.contract({"check": "page_count", "file": "o.pdf", "min": 2})
+        self.gate("lock", "--relock", "test")
+        self.expect(1, "1 physical page")
+
+    def test_page_count_needs_a_limit(self):
+        self.contract({"check": "page_count", "file": "o.pdf"})
+        self.assertIn("needs min or max", self.gate("check")[1]["error"])
+
+    @unittest.skipUnless(shutil.which("soffice"), "needs LibreOffice")
+    def test_docx_estimate_is_not_a_pass(self):
+        from test_docs import docx
+        self.put("o.docx", docx("<w:p><w:r><w:t>hi</w:t></w:r></w:p>"))
+        self.contract({"check": "page_count", "file": "o.docx", "max": 5})
+        self.gate("lock")
+        if os.name != "nt":
+            self.expect(3, "estimate")
+
     # hook
     def hook(self, **event):
         return subprocess.run([sys.executable, str(HOOK)], input=json.dumps(event), capture_output=True,

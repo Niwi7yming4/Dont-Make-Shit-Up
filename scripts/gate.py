@@ -21,6 +21,8 @@ import uuid
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
+import doc_lib
+import doc_pages
 import kernel_lib as k
 
 STATE = ".dmsu"
@@ -69,6 +71,8 @@ def read_contract(path):
         ids = [r["id"] for r in contract["requirements"]]
         if len(ids) != len(set(ids)):
             errors.append("contract: duplicate requirement id")
+        errors += [f"contract: {r['id']} needs min or max" for r in contract["requirements"]
+                   if r["check"] == "page_count" and "min" not in r and "max" not in r]
     if errors:
         raise Usage("invalid contract: " + "; ".join(errors))
     return contract
@@ -236,6 +240,19 @@ def pdf_font(base, req, _):
     return True, "all checked text uses the required embedded fonts", evidence
 
 
+def page_count(base, req, _):
+    path = inside(base, req["file"])
+    if not path.is_file():
+        return False, "file does not exist", {}
+    report, pages, _ = doc_pages.measure(path)
+    n, low, high = len(pages), req.get("min", 0), req.get("max", float("inf"))
+    evidence = {"page_count": n, "engine": report["engine"], "certainty": report["certainty"]}
+    if report["certainty"] != "measured":
+        return None, f"{n} page(s) is a LibreOffice estimate; export a PDF from Word and check that file", evidence
+    limits = f"min {req.get('min', '-')}, max {req.get('max', '-')}"
+    return low <= n <= high, f"{n} physical page(s); {limits}", evidence
+
+
 def source_intact(base, req, locked):
     current = file_sha(base, req["file"])
     evidence = {"current": current, "locked": locked, "expected": req.get("sha256")}
@@ -327,12 +344,12 @@ def check(contract_path, expect_lock=None):
         else:
             add("(lock)", "lock", True, "contract unchanged since lock")
     checks = {"pdf_font": pdf_font, "source_intact": source_intact, "same_run": same_run,
-              "json_scope": json_scope,
+              "json_scope": json_scope, "page_count": page_count,
               "file_scope": lambda b, r, l: file_scope(b, r, l, contract_path)}
     for req in contract["requirements"]:
         try:
             outcome = checks[req["check"]](base, req, locked.get(req["id"]))
-        except (OSError, ValueError, KeyError, ET.ParseError, subprocess.SubprocessError) as exc:
+        except (OSError, ValueError, KeyError, ET.ParseError, doc_lib.ToolError, subprocess.SubprocessError) as exc:
             outcome = (None, f"could not measure: {type(exc).__name__}: {exc}", {})
         add(req["id"], req["check"], *outcome)
     value = logic.all(r.pop("_v") for r in results)

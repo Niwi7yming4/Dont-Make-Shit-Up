@@ -20,9 +20,10 @@ def same(a, b):
 
 # ---- schema (small JSON Schema subset; unsupported keywords are errors, never ignored) ----
 TYPES = {"object": lambda v: isinstance(v, dict), "array": lambda v: isinstance(v, list),
-         "string": lambda v: isinstance(v, str), "boolean": lambda v: isinstance(v, bool)}
+         "string": lambda v: isinstance(v, str), "boolean": lambda v: isinstance(v, bool),
+         "integer": lambda v: isinstance(v, int) and not isinstance(v, bool)}
 KEYWORDS = {"type", "const", "enum", "pattern", "minLength", "minItems", "maxItems", "items",
-            "required", "properties", "additionalProperties", "oneOf"}
+            "required", "properties", "additionalProperties", "oneOf", "minimum"}
 
 
 def validate(value, schema, where="$"):
@@ -36,6 +37,8 @@ def validate(value, schema, where="$"):
         errors.append(f"{where}: must be {schema['const']!r}")
     if "enum" in schema and not any(same(value, x) for x in schema["enum"]):
         errors.append(f"{where}: must be one of {schema['enum']}")
+    if "minimum" in schema and value < schema["minimum"]:
+        errors.append(f"{where}: must be at least {schema['minimum']}")
     if isinstance(value, str):
         if "pattern" in schema and not re.search(schema["pattern"], value):
             errors.append(f"{where}: does not match {schema['pattern']}")
